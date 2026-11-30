@@ -1,0 +1,5 @@
+
+Python is a popular programming language.
+Python is easy to learn.
+Programming helps us solve problems.
+Python is used in data science and web development.
